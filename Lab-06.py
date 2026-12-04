@@ -6,8 +6,6 @@ TR = [] #Total Rooms
 HA = [] #Housing Age
 MI = [] #Median Income
 MHV = [] #Median house value
-#20 - 30 rows
-#Must be done before 3PM!!!
 Room_median = 0
 Data_File = pd.read_csv("data01.csv")
 
